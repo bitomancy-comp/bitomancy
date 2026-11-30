@@ -1,105 +1,313 @@
-<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bitomancy Scalper: NIFTY, Sensex, Stocks &amp; Crypto Signal Software | BITOMANCY</title>
-<meta name="description" content="Bitomancy Scalper for Windows: EMA + RSI signals with entry, stop-loss and target. Standard for NIFTY and BANK NIFTY (₹2,999), Pro adds Sensex, Indian stocks and crypto (₹19,999). Try the live demo.">
-<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bitomancy Scalper: NIFTY, Sensex, Stocks & Crypto Signal Software | BITOMANCY</title>
+<meta name="description" content="Bitomancy Scalper for Windows: EMA + RSI signals with entry, stop-loss and target. Download the free demo, or buy Standard (₹2,999) or Pro (₹19,999), one-time.">
 <link rel="canonical" href="https://bitomancy.in/bitomancy-scalper.html">
-<meta property="og:type" content="website"><meta property="og:site_name" content="BITOMANCY"><meta property="og:title" content="Bitomancy Scalper: NIFTY, Sensex, Stocks &amp; Crypto Signal Software">
-<meta property="og:description" content="Windows signal software with entry, stop-loss and target. Standard ₹2,999 or Pro ₹19,999, one-time. Try the demo."><meta property="og:url" content="https://bitomancy.in/bitomancy-scalper.html"><meta property="og:image" content="https://bitomancy.in/images/ai-agents-explained.png">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Bitomancy Scalper: signal software for NIFTY, Sensex, stocks and crypto"><meta name="twitter:description" content="One-time Windows tool, no subscription. Try the live signal demo.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BITOMANCY">
+<meta property="og:title" content="Bitomancy Scalper: NIFTY, Sensex, Stocks & Crypto Signal Software">
+<meta property="og:description" content="Windows signal software with entry, stop-loss and target. Free demo download. Standard ₹2,999 or Pro ₹19,999, one-time.">
+<meta property="og:url" content="https://bitomancy.in/bitomancy-scalper.html">
+<meta property="og:image" content="https://bitomancy.in/images/ai-agents-explained.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/styles.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[
-{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bitomancy.in/"},{"@type":"ListItem","position":2,"name":"Bitomancy Scalper","item":"https://bitomancy.in/bitomancy-scalper.html"}]},
-{"@type":"SoftwareApplication","name":"Bitomancy Scalper","applicationCategory":"FinanceApplication","operatingSystem":"Windows 10, Windows 11","description":"Educational technical-analysis desktop software showing buy-call, buy-put or wait signals with entry, stop-loss and target.","url":"https://bitomancy.in/bitomancy-scalper.html","publisher":{"@type":"Organization","name":"BITOMANCY","url":"https://bitomancy.in/"},"offers":[{"@type":"Offer","name":"Standard (NIFTY and BANK NIFTY)","price":"2999","priceCurrency":"INR","url":"https://bitomancer6.gumroad.com/l/gwkqhf","availability":"https://schema.org/InStock"},{"@type":"Offer","name":"Multi-Market Pro","price":"19999","priceCurrency":"INR","url":"https://bitomancer6.gumroad.com/l/qrrnwd","availability":"https://schema.org/InStock"}]},
-{"@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"Is Bitomancy Scalper a subscription?","acceptedAnswer":{"@type":"Answer","text":"No. It is a one-time purchase on Gumroad. One licence covers one computer."}},
-{"@type":"Question","name":"Does it place trades for me?","acceptedAnswer":{"@type":"Answer","text":"No. It only shows signals for you to review. You decide whether to trade."}},
-{"@type":"Question","name":"Does it guarantee profit?","acceptedAnswer":{"@type":"Answer","text":"No. Signals follow fixed technical rules and can be wrong. It is an educational tool, not investment advice."}},
-{"@type":"Question","name":"What is the difference between Standard and Pro?","acceptedAnswer":{"@type":"Answer","text":"Standard covers NIFTY and BANK NIFTY. Pro adds Sensex and other Indian indices, Indian stocks and crypto markets."}},
-{"@type":"Question","name":"Can I use it on two computers?","acceptedAnswer":{"@type":"Answer","text":"One licence covers one computer. Email support to move it to a new one."}},
-{"@type":"Question","name":"How do I activate it?","acceptedAnswer":{"@type":"Answer","text":"Install the app, note your Machine ID, and email it with your Gumroad receipt to support.bitomancy@gmail.com to receive your activation code."}}]}]}</script>
 <style>
-.sc-hero{display:grid;gap:28px;grid-template-columns:1.1fr .9fr;align-items:start}
-.sc-price{display:flex;gap:14px;flex-wrap:wrap;margin:18px 0}
-.sc-price a{display:block;border:1px solid var(--line);padding:14px 18px;text-decoration:none;color:inherit}
-.sc-price b{display:block;font-size:1.5rem}
-.sc-demo{border:1px solid var(--line);padding:14px}
-.sc-demo canvas{width:100%;height:300px;display:block;background:var(--bg)}
-.sc-bar{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;align-items:center}
-.sc-bar select,.sc-bar button{background:var(--bg);color:var(--text);border:1px solid var(--line);padding:8px 10px;font:inherit;cursor:pointer}
-.sc-bar button[aria-pressed=true]{outline:2px solid currentColor}
-.sc-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
-.sc-stats div{border:1px solid var(--line);padding:8px}.sc-stats span{display:block;font-size:.8rem;opacity:.7}.sc-stats strong{font-size:1.15rem}
-.up{color:#2ecc71}.dn{color:#ff5d5d}
-.sc-tbl{width:100%;border-collapse:collapse;overflow-x:auto;display:block}.sc-tbl th,.sc-tbl td{border:1px solid var(--line);padding:10px;text-align:left}
-.sc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.sc-grid>div{border:1px solid var(--line);padding:16px}
-details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;font-weight:700}
-.risk{font-size:.85rem;opacity:.8;border:1px solid var(--line);padding:14px;margin-top:30px}
-@media(max-width:820px){.sc-hero{grid-template-columns:1fr}}
-</style></head><body>
-<header class="header"><div class="container nav"><a class="brand" href="/">BITOMANCY</a><nav class="nav-simple"><a href="/">HOME</a><a href="/blog.html">BLOG</a><a href="/tools.html">TOOLS</a><a href="/products.html">PRODUCTS</a><a href="/about.html">ABOUT</a></nav><div class="nav-actions"><button class="icon-btn" id="themeBtn" aria-label="Toggle theme">☼</button></div></div></header>
-<main class="container section">
-<p class="muted"><a href="/products.html">Bitomancy Products</a> / Bitomancy Scalper</p>
-<div class="sc-hero"><div>
-<div class="eyebrow">Educational trading software · Windows 10/11</div>
+/* Page-scoped styles. Prefixed "sc-" so nothing clashes with styles.css */
+:root{--sc-bg:#f6f7f9;--sc-panel:#ffffff;--sc-line:#d9dde3;--sc-text:#141820;--sc-mute:#5b6472;--sc-go:#15803d;--sc-go-ink:#ffffff;--sc-up:#15803d;--sc-down:#c2262e;--sc-warn:#8a6100}
+:root[data-theme="dark"]{--sc-bg:#0e1116;--sc-panel:#161b22;--sc-line:#2a313c;--sc-text:#e8ecf1;--sc-mute:#98a2b0;--sc-go:#2fd36b;--sc-go-ink:#04210f;--sc-up:#2fd36b;--sc-down:#ff5a62;--sc-warn:#f0b429}
+.sc-wrap{max-width:1000px;margin:0 auto;padding:28px 20px 60px}
+.sc-crumb{font-size:14px;color:var(--sc-mute);margin-bottom:18px}
+.sc-crumb a{color:inherit}
+.sc-hero h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:6px 0 14px;letter-spacing:-.02em}
+.sc-hero p.sc-lead{font-size:19px;line-height:1.55;color:var(--sc-mute);max-width:62ch;margin:0 0 26px}
+.sc-tag{display:inline-block;font-size:14px;color:var(--sc-mute);border:1px solid var(--sc-line);border-radius:999px;padding:4px 12px}
+
+/* The big demo block: the one loud thing on the page */
+.sc-demo-dl{display:flex;align-items:center;gap:22px;flex-wrap:wrap;background:var(--sc-panel);border:2px solid var(--sc-go);border-radius:18px;padding:22px 24px;margin:0 0 18px}
+.sc-bigbtn{display:inline-flex;align-items:center;gap:14px;background:var(--sc-go);color:var(--sc-go-ink)!important;font-weight:800;font-size:clamp(20px,3.4vw,28px);line-height:1;padding:22px 38px;border-radius:14px;text-decoration:none!important;box-shadow:0 10px 30px rgba(47,211,107,.25);transition:transform .12s ease,box-shadow .12s ease}
+.sc-bigbtn:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(47,211,107,.4)}
+.sc-bigbtn:focus-visible,.sc-buy:focus-visible,.sc-ctl:focus-visible{outline:3px solid var(--sc-text);outline-offset:3px}
+.sc-bigbtn svg{width:30px;height:30px;flex:none}
+.sc-demo-dl .sc-note{flex:1 1 260px;font-size:15px;line-height:1.5;color:var(--sc-mute);margin:0}
+.sc-demo-dl .sc-note b{color:var(--sc-text)}
+
+.sc-buys{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:0 0 10px}
+.sc-buy{display:block;text-decoration:none!important;color:var(--sc-text)!important;background:var(--sc-panel);border:1px solid var(--sc-line);border-radius:14px;padding:16px 18px}
+.sc-buy:hover{border-color:var(--sc-text)}
+.sc-buy small{display:block;color:var(--sc-mute);font-size:14px}
+.sc-buy strong{display:block;font-size:26px;margin:4px 0}
+.sc-buy span{font-size:15px;font-weight:600}
+.sc-risk-line{font-size:14px;color:var(--sc-warn);margin:10px 0 0}
+
+h2.sc-h{font-size:clamp(24px,3.4vw,32px);margin:56px 0 14px;letter-spacing:-.01em}
+
+/* Simulated demo */
+.sc-panel{background:var(--sc-panel);border:1px solid var(--sc-line);border-radius:16px;padding:16px}
+.sc-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-bottom:12px}
+.sc-controls label{display:flex;flex-direction:column;font-size:13px;color:var(--sc-mute);gap:4px}
+.sc-ctl{background:var(--sc-bg);color:var(--sc-text);border:1px solid var(--sc-line);border-radius:10px;padding:9px 12px;font:inherit;font-size:15px;cursor:pointer}
+.sc-ctl:hover{border-color:var(--sc-text)}
+.sc-ctl[aria-pressed="true"]{background:var(--sc-text);color:var(--sc-bg)}
+.sc-sim{margin-left:auto;font-size:13px;color:var(--sc-warn);font-weight:700}
+#scChart{width:100%;height:300px;display:block;background:var(--sc-bg);border-radius:12px;border:1px solid var(--sc-line)}
+.sc-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:12px}
+.sc-stat{background:var(--sc-bg);border:1px solid var(--sc-line);border-radius:12px;padding:10px 12px}
+.sc-stat small{display:block;font-size:13px;color:var(--sc-mute)}
+.sc-stat b{font-size:20px;font-variant-numeric:tabular-nums}
+#scSignal.buy{color:var(--sc-up)}#scSignal.sell{color:var(--sc-down)}
+.sc-legend{font-size:13px;color:var(--sc-mute);margin:10px 0 0}
+.sc-legend i{display:inline-block;width:18px;height:3px;vertical-align:middle;margin:0 5px 0 12px;border-radius:2px}
+
+table.sc-table{width:100%;border-collapse:collapse;font-size:16px}
+.sc-table th,.sc-table td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--sc-line)}
+.sc-table th:not(:first-child),.sc-table td:not(:first-child){text-align:center}
+.sc-table thead th{font-size:15px}
+.sc-scroll{overflow-x:auto}
+.sc-yes{color:var(--sc-up);font-weight:700}.sc-no{color:var(--sc-mute)}
+
+.sc-feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.sc-feats div{border-left:3px solid var(--sc-line);padding:2px 0 2px 14px}
+.sc-feats h3{margin:0 0 4px;font-size:18px}.sc-feats p{margin:0;color:var(--sc-mute);line-height:1.5}
+ol.sc-steps{padding-left:22px;line-height:1.75;font-size:17px}
+ol.sc-steps li{margin-bottom:6px}
+.sc-faq details{border-bottom:1px solid var(--sc-line);padding:14px 0}
+.sc-faq summary{cursor:pointer;font-weight:700;font-size:17px}
+.sc-faq p{margin:10px 0 0;color:var(--sc-mute);line-height:1.6}
+.sc-disc{margin-top:44px;border:1px solid var(--sc-warn);border-radius:12px;padding:16px 18px;font-size:14px;line-height:1.65;color:var(--sc-mute)}
+.sc-disc b{color:var(--sc-warn)}
+.sc-bottom-cta{text-align:center;margin-top:48px}
+@media(max-width:600px){.sc-demo-dl{padding:16px}.sc-bigbtn{width:100%;justify-content:center;padding:20px 18px}#scChart{height:240px}}
+@media(prefers-reduced-motion:reduce){.sc-bigbtn{transition:none}}
+</style>
+</head>
+<body>
+<header class="header"><div class="container nav"><a class="brand" href="/">BITO<span>MANCY</span></a><nav class="nav-simple"><a href="/">HOME</a><a href="/blog.html">BLOG</a><a href="/tools.html">TOOLS</a><a href="/products.html">PRODUCTS</a><a href="/about.html">ABOUT</a></nav><div class="nav-actions"><button class="icon-btn" id="themeBtn" aria-label="Toggle theme">☼</button></div></div></header>
+
+<main class="sc-wrap">
+<div class="sc-crumb"><a href="/products.html">Bitomancy Products</a> / Bitomancy Scalper</div>
+
+<section class="sc-hero">
+<span class="sc-tag">Educational trading software for Windows 10 and 11</span>
 <h1>Bitomancy Scalper: signals for NIFTY, Sensex, stocks and crypto</h1>
-<p>A desktop app that reads price action on 1-minute and 3-minute charts and shows a buy-call, buy-put or wait signal with entry, stop-loss and target. Pick the edition that matches the markets you follow. Both are one-time purchases with no subscription.</p>
-<div class="sc-price">
-<a href="https://bitomancer6.gumroad.com/l/gwkqhf" target="_blank" rel="noopener"><span>Standard · NIFTY &amp; BANK NIFTY</span><b>₹2,999</b><span>Buy on Gumroad</span></a>
-<a href="https://bitomancer6.gumroad.com/l/qrrnwd" target="_blank" rel="noopener"><span>Multi-Market Pro · indices, stocks, crypto</span><b>₹19,999</b><span>Buy on Gumroad</span></a></div>
-<p class="muted">Not investment advice. Signals can be wrong and you can lose money.</p></div>
-<div class="sc-demo" id="demo"><h2 style="margin-top:0">Try the signal demo</h2>
-<div class="sc-bar"><span>Edition</span><button id="edStd" aria-pressed="true">Standard</button><button id="edPro" aria-pressed="false">Pro</button>
-<label class="muted" for="mk">Market</label><select id="mk"></select>
-<select id="tf" aria-label="Timeframe"><option value="1">1-min</option><option value="3">3-min</option></select></div>
-<canvas id="cv" width="640" height="300" role="img" aria-label="Simulated candlestick chart with EMA lines and signal levels"></canvas>
-<div class="sc-bar"><button id="nx">Next candle</button><button id="ap" aria-pressed="false">Auto-play</button><button id="nw">New sample</button><span class="muted">SIMULATED DATA, not live market</span></div>
-<div class="sc-stats" aria-live="polite"><div><span>Signal</span><strong id="sg">WAIT</strong></div><div><span>Entry</span><strong id="en">–</strong></div><div><span>Stop-loss</span><strong id="sl">–</strong></div><div><span>Target</span><strong id="tg">–</strong></div><div><span>RSI (14)</span><strong id="rs">–</strong></div><div><span>Trend</span><strong id="td">–</strong></div><div><span>Demo result</span><strong id="rl">–</strong></div></div>
-<p class="muted" id="msg" style="min-height:1.4em"></p></div></div>
-<h2>Standard vs Multi-Market Pro</h2>
-<table class="sc-tbl"><thead><tr><th></th><th>Standard</th><th>Multi-Market Pro</th></tr></thead><tbody>
-<tr><td>Price (one-time)</td><td>₹2,999</td><td>₹19,999</td></tr><tr><td>NIFTY and BANK NIFTY</td><td>Yes</td><td>Yes</td></tr><tr><td>Sensex and other Indian indices</td><td>No</td><td>Yes</td></tr><tr><td>Indian stocks</td><td>No</td><td>Yes</td></tr><tr><td>Crypto markets</td><td>No</td><td>Yes</td></tr><tr><td>Signal, entry, stop-loss, target</td><td>Yes</td><td>Yes</td></tr><tr><td>1-min and 3-min charts</td><td>Yes</td><td>Yes</td></tr><tr><td>One-computer Machine ID licence</td><td>Yes</td><td>Yes</td></tr></tbody></table>
-<h2>What you get</h2><div class="sc-grid"><div><h3>Clear signals</h3><p>Buy call, buy put or wait, with the full plan visible before you act.</p></div><div><h3>Index option strikes</h3><p>View option prices of chosen strikes next to the chart.</p></div><div><h3>Built-in risk notice</h3><p>A market-risk disclaimer is part of the app.</p></div><div><h3>No monthly fee</h3><p>Pay once. One licence per computer.</p></div></div>
-<p>Size your trades first with the free <a href="/tools.html#position-size">position size and risk calculator</a> and <a href="/tools.html#pivot">pivot point calculator</a>.</p>
-<h2>How it works</h2><ol><li>Buy your edition on Gumroad and download the file.</li><li>Install and open the app on Windows, then note your Machine ID.</li><li>Email the Machine ID and receipt to <a href="mailto:support.bitomancy@gmail.com">support.bitomancy@gmail.com</a> and enter the activation code.</li><li>Choose a market and timeframe and follow the signals as a learning aid.</li></ol>
-<h2>Questions</h2>
+<p class="sc-lead">A desktop app that reads price action on 1-minute and 3-minute charts and shows a buy call, buy put or wait signal, with entry, stop-loss and target. One-time purchase, no subscription.</p>
+
+<!-- BIG DEMO DOWNLOAD BUTTON -->
+<div class="sc-demo-dl" id="demo-download">
+  <a class="sc-bigbtn" href="/demo/BitomancyScalperDemo.exe" download="BitomancyScalperDemo.exe">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+    Download free demo
+  </a>
+  <p class="sc-note"><b>Free Windows demo.</b> Download and run the app, then test it on sample data before you buy. No account needed. Windows may show a SmartScreen notice for new software: choose <b>More info → Run anyway</b>.</p>
+</div>
+
+<div class="sc-buys">
+  <a class="sc-buy" href="https://bitomancer6.gumroad.com/l/gwkqhf" target="_blank" rel="noopener"><small>Standard: NIFTY and BANK NIFTY</small><strong>₹2,999</strong><span>Buy on Gumroad →</span></a>
+  <a class="sc-buy" href="https://bitomancer6.gumroad.com/l/qrrnwd" target="_blank" rel="noopener"><small>Multi-Market Pro: indices, stocks, crypto</small><strong>₹19,999</strong><span>Buy on Gumroad →</span></a>
+</div>
+<p class="sc-risk-line">Not investment advice. Signals can be wrong and you can lose money.</p>
+</section>
+
+<section id="try-demo">
+<h2 class="sc-h">Try the signal demo in your browser</h2>
+<div class="sc-panel">
+  <div class="sc-controls">
+    <label>Edition
+      <select class="sc-ctl" id="scEdition"><option value="std">Standard</option><option value="pro">Pro</option></select>
+    </label>
+    <label>Market
+      <select class="sc-ctl" id="scMarket"></select>
+    </label>
+    <label>Timeframe
+      <span><button class="sc-ctl" id="tf1" aria-pressed="true">1-min</button> <button class="sc-ctl" id="tf3" aria-pressed="false">3-min</button></span>
+    </label>
+    <button class="sc-ctl" id="scNext">Next candle</button>
+    <button class="sc-ctl" id="scAuto" aria-pressed="false">Auto-play</button>
+    <button class="sc-ctl" id="scNew">New sample</button>
+    <span class="sc-sim">SIMULATED DATA, not live market</span>
+  </div>
+  <canvas id="scChart" role="img" aria-label="Simulated candlestick chart with two moving averages"></canvas>
+  <p class="sc-legend"><i style="background:#4aa3ff"></i>EMA 9<i style="background:#f0b429"></i>EMA 21<i style="background:var(--sc-up)"></i>Entry<i style="background:var(--sc-down)"></i>Stop-loss</p>
+  <div class="sc-stats" aria-live="polite">
+    <div class="sc-stat"><small>Signal</small><b id="scSignal">WAIT</b></div>
+    <div class="sc-stat"><small>Entry</small><b id="scEntry">–</b></div>
+    <div class="sc-stat"><small>Stop-loss</small><b id="scSL">–</b></div>
+    <div class="sc-stat"><small>Target</small><b id="scTP">–</b></div>
+    <div class="sc-stat"><small>RSI (14)</small><b id="scRSI">–</b></div>
+    <div class="sc-stat"><small>Trend</small><b id="scTrend">–</b></div>
+    <div class="sc-stat"><small>Demo result</small><b id="scRes">–</b></div>
+  </div>
+</div>
+</section>
+
+<section>
+<h2 class="sc-h">Standard vs Multi-Market Pro</h2>
+<div class="sc-scroll"><table class="sc-table">
+<thead><tr><th></th><th>Standard</th><th>Multi-Market Pro</th></tr></thead>
+<tbody>
+<tr><td>Price (one-time)</td><td>₹2,999</td><td>₹19,999</td></tr>
+<tr><td>NIFTY and BANK NIFTY</td><td class="sc-yes">Yes</td><td class="sc-yes">Yes</td></tr>
+<tr><td>Sensex and other Indian indices</td><td class="sc-no">No</td><td class="sc-yes">Yes</td></tr>
+<tr><td>Indian stocks</td><td class="sc-no">No</td><td class="sc-yes">Yes</td></tr>
+<tr><td>Crypto markets</td><td class="sc-no">No</td><td class="sc-yes">Yes</td></tr>
+<tr><td>Signal, entry, stop-loss, target</td><td class="sc-yes">Yes</td><td class="sc-yes">Yes</td></tr>
+<tr><td>1-min and 3-min charts</td><td class="sc-yes">Yes</td><td class="sc-yes">Yes</td></tr>
+<tr><td>One-computer Machine ID licence</td><td class="sc-yes">Yes</td><td class="sc-yes">Yes</td></tr>
+</tbody></table></div>
+</section>
+
+<section>
+<h2 class="sc-h">What you get</h2>
+<div class="sc-feats">
+<div><h3>Clear signals</h3><p>Buy call, buy put or wait, with the full plan visible before you act.</p></div>
+<div><h3>Index option strikes</h3><p>View option prices of chosen strikes next to the chart.</p></div>
+<div><h3>Built-in risk notice</h3><p>A market-risk disclaimer is part of the app.</p></div>
+<div><h3>No monthly fee</h3><p>Pay once. One licence per computer.</p></div>
+</div>
+<p style="margin-top:18px;color:var(--sc-mute)">Size your trades first with the free <a href="/tools.html#position-size">position size and risk calculator</a> and <a href="/tools.html#pivot">pivot point calculator</a>.</p>
+</section>
+
+<section>
+<h2 class="sc-h">How it works</h2>
+<ol class="sc-steps">
+<li><b>Try the demo first.</b> Download the free demo above (one .exe file) and test it on sample data.</li>
+<li>Buy your edition on Gumroad and download the full file.</li>
+<li>Install and open the app on Windows, then note your Machine ID.</li>
+<li>Email the Machine ID and receipt to <a href="mailto:support.bitomancy@gmail.com">support.bitomancy@gmail.com</a> and enter the activation code.</li>
+<li>Choose a market and timeframe and follow the signals as a learning aid.</li>
+</ol>
+</section>
+
+<section class="sc-faq">
+<h2 class="sc-h">Questions</h2>
+<details><summary>Is the demo really free?</summary><p>Yes. It runs on sample data so you can see how signals, entry, stop-loss and target look before you buy.</p></details>
 <details><summary>Is it a subscription?</summary><p>No. One payment covers one computer.</p></details>
 <details><summary>Does it place trades for me?</summary><p>No. It shows signals for you to review. You decide whether to trade.</p></details>
 <details><summary>Does it guarantee profit?</summary><p>No. No tool can. Signals can be wrong.</p></details>
 <details><summary>Which edition should I buy?</summary><p>Standard if you trade only NIFTY and BANK NIFTY. Pro if you also follow Sensex, Indian stocks or crypto.</p></details>
 <details><summary>Can I use it on two computers?</summary><p>One licence covers one computer. Email support to move it.</p></details>
 <details><summary>How do I get support?</summary><p>Email support.bitomancy@gmail.com with your Gumroad receipt.</p></details>
-<p class="risk"><strong>Risk disclaimer.</strong> Investments in securities markets, derivatives and crypto assets are subject to market risk. Read all related documents carefully. Bitomancy is an educational software tool, not investment advice, and the seller is not registered with SEBI as an investment adviser or research analyst. Signals are generated by fixed technical rules; they can be wrong, and you can lose money. Demo charts use simulated data. Past or simulated performance does not indicate future results. Trade only with money you can afford to lose.</p>
+</section>
+
+<div class="sc-bottom-cta">
+  <a class="sc-bigbtn" href="/demo/BitomancyScalperDemo.exe" download="BitomancyScalperDemo.exe">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+    Download free demo
+  </a>
+</div>
+
+<p class="sc-disc"><b>Risk disclaimer.</b> Investments in securities markets, derivatives and crypto assets are subject to market risk. Read all related documents carefully. Bitomancy is an educational software tool, not investment advice, and the seller is not registered with SEBI as an investment adviser or research analyst. Signals are generated by fixed technical rules; they can be wrong, and you can lose money. Demo charts use simulated data. Past or simulated performance does not indicate future results. Trade only with money you can afford to lose.</p>
 </main>
+
 <footer class="footer"><div class="container footer-grid"><div><a class="brand" href="/">BITOMANCY</a><p>AI • TECH • DIGITAL GROWTH</p><p class="muted">Technology explained simply. Tools that actually help.</p></div><div><h4>Explore</h4><a href="/blog.html">Articles</a> <a href="/tools.html">Free Tools</a> <a href="/products.html">Products</a></div><div><h4>Company</h4><a href="/about.html">About</a> <a href="/contact.html">Contact</a></div><div><h4>Legal</h4><a href="/privacy.html">Privacy</a> <a href="/terms.html">Terms</a> <a href="/disclaimer.html">Disclaimer</a> <a href="/affiliate-disclosure.html">Affiliate Disclosure</a></div></div><div class="container copyright">© 2026 BITOMANCY — ALL RIGHTS RESERVED</div></footer>
+
 <script src="/script.js"></script>
 <script>
-(()=>{const $=i=>document.getElementById(i);
-const M={nifty:["NIFTY 50",24500,.0005,0,"index"],bank:["BANK NIFTY",52000,.0007,0,"index"],sensex:["SENSEX",80500,.0005,1,"index"],stock:["Indian stock (sample)",1400,.0009,1,"stock"],btc:["Bitcoin (BTC)",65000,.0014,1,"crypto"]};
-let pro=false,C=[],seed=7,trade=null,timer=null,res="–";
-const rnd=()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
-const fmt=v=>v.toLocaleString("en-IN",{maximumFractionDigits:v<100?4:2});
-function fill(){const s=$("mk");s.innerHTML="";for(const k in M){const o=document.createElement("option");o.value=k;o.textContent=M[k][0]+(M[k][3]&&!pro?" (Pro)":"");s.appendChild(o)}}
-function ema(a,n){const k=2/(n+1),r=[];a.forEach((v,i)=>r.push(i?v*k+r[i-1]*(1-k):v));return r}
-function rsi(a,n=14){if(a.length<=n)return null;let g=0,l=0;for(let i=a.length-n;i<a.length;i++){const d=a[i]-a[i-1];d>0?g+=d:l-=d}return l===0?100:100-100/(1+g/l)}
-function mk(){const m=M[$("mk").value],v=m[2]*Math.sqrt(+$("tf").value),p=C.length?C[C.length-1].c:m[1],o=p,c=o*(1+(rnd()-.5)*2*v+(Math.sin(C.length/9)*v*.35)),h=Math.max(o,c)*(1+rnd()*v*.5),l=Math.min(o,c)*(1-rnd()*v*.5);C.push({o,h,l,c})}
-function reset(){C=[];trade=null;res="–";seed=Math.floor(Math.random()*1e6);for(let i=0;i<45;i++)mk();draw()}
-function step(){mk();if(C.length>90)C.shift();const cl=C.map(x=>x.c),e9=ema(cl,9),e21=ema(cl,21),n=cl.length-1,R=rsi(cl),last=C[n];
- if(trade){if(trade.d>0?(last.l<=trade.sl):(last.h>=trade.sl)){res="Stop hit";trade=null}else if(trade.d>0?(last.h>=trade.tg):(last.l<=trade.tg)){res="Target hit";trade=null}}
- if(!trade&&R!==null){const up=e9[n-1]<=e21[n-1]&&e9[n]>e21[n]&&R>50,dn=e9[n-1]>=e21[n-1]&&e9[n]<e21[n]&&R<50;
-  if(up||dn){const d=up?1:-1,w=C.slice(-5),sl=d>0?Math.min(...w.map(x=>x.l)):Math.max(...w.map(x=>x.h)),risk=Math.abs(last.c-sl)||last.c*.001;trade={d,en:last.c,sl,tg:last.c+d*risk*1.5};res="Open"}}
- draw()}
-function draw(){const cv=$("cv"),x=cv.getContext("2d"),W=cv.width,H=cv.height,cs=getComputedStyle(document.documentElement),tx=cs.getPropertyValue("--text")||"#ccc",ln=cs.getPropertyValue("--line")||"#444";
- x.clearRect(0,0,W,H);const V=C.slice(-60),all=V.flatMap(k=>[k.h,k.l]).concat(trade?[trade.sl,trade.tg]:[]),hi=Math.max(...all),lo=Math.min(...all),sy=v=>10+(hi-v)/(hi-lo||1)*(H-20),bw=W/V.length;
- V.forEach((k,i)=>{const cx=i*bw+bw/2,u=k.c>=k.o;x.strokeStyle=x.fillStyle=u?"#2ecc71":"#ff5d5d";x.beginPath();x.moveTo(cx,sy(k.h));x.lineTo(cx,sy(k.l));x.stroke();x.fillRect(cx-bw*.3,Math.min(sy(k.o),sy(k.c)),bw*.6,Math.max(1,Math.abs(sy(k.o)-sy(k.c))))});
- const cl=C.map(k=>k.c),line=(a,col)=>{x.strokeStyle=col;x.lineWidth=1.5;x.beginPath();a.slice(-60).forEach((v,i)=>i?x.lineTo(i*bw+bw/2,sy(v)):x.moveTo(bw/2,sy(v)));x.stroke()};line(ema(cl,9),"#f5c542");line(ema(cl,21),"#5aa9ff");x.lineWidth=1;
- if(trade)[["en",tx],["sl","#ff5d5d"],["tg","#2ecc71"]].forEach(([k,c])=>{const v=k=="en"?trade.en:trade[k];x.strokeStyle=c;x.setLineDash([6,4]);x.beginPath();x.moveTo(0,sy(v));x.lineTo(W,sy(v));x.stroke();x.setLineDash([])});
- const R=rsi(cl),e9=ema(cl,9),e21=ema(cl,21),n=cl.length-1,lab=M[$("mk")?.value||"nifty"][4]==="index";
- $("sg").textContent=trade?(trade.d>0?(lab?"BUY CALL":"LONG"):(lab?"BUY PUT":"SHORT")):"WAIT";$("sg").className=trade?(trade.d>0?"up":"dn"):"";
- $("en").textContent=trade?fmt(trade.en):"–";$("sl").textContent=trade?fmt(trade.sl):"–";$("tg").textContent=trade?fmt(trade.tg):"–";$("rs").textContent=R?R.toFixed(1):"–";$("td").textContent=e9[n]>e21[n]?"Up":"Down";$("rl").textContent=res}
-function ed(p){pro=p;$("edStd").setAttribute("aria-pressed",!p);$("edPro").setAttribute("aria-pressed",p);const v=$("mk").value;fill();$("mk").value=(!p&&M[v][3])?"nifty":v;$("msg").textContent=p?"Pro: all markets unlocked in the demo.":"Standard: NIFTY and BANK NIFTY. Switch to Pro to preview Sensex, stocks and crypto.";reset()}
-$("mk").onchange=()=>{if(M[$("mk").value][3]&&!pro){$("msg").textContent=M[$("mk").value][0]+" is available in Multi-Market Pro. Switch edition to preview it.";$("mk").value="nifty"}reset()};
-$("tf").onchange=reset;$("nw").onclick=reset;$("nx").onclick=step;$("edStd").onclick=()=>ed(false);$("edPro").onclick=()=>ed(true);
-$("ap").onclick=function(){const on=this.getAttribute("aria-pressed")!=="true";this.setAttribute("aria-pressed",on);clearInterval(timer);if(on)timer=setInterval(step,700)};
-fill();ed(false);
+(function(){
+  // Simulated demo only: random-walk candles, EMA 9/21 + RSI 14 rules.
+  var MARKETS={
+    std:[["NIFTY 50",24500,18],["BANK NIFTY",52500,45]],
+    pro:[["NIFTY 50",24500,18],["BANK NIFTY",52500,45],["SENSEX",80500,60],["RELIANCE",1380,2.2],["BTC/USDT",95000,140]]
+  };
+  var $=function(id){return document.getElementById(id)};
+  var cv=$("scChart"),ctx=cv.getContext("2d");
+  var candles,mkt,tf=1,trade=null,timer=null,sig="WAIT",lastRes="–";
+
+  function fill(){
+    var ed=$("scEdition").value,sel=$("scMarket");sel.innerHTML="";
+    MARKETS[ed].forEach(function(m,i){var o=document.createElement("option");o.value=i;o.textContent=m[0];sel.appendChild(o)});
+  }
+  function vol(){return mkt[2]*(tf===3?1.7:1)}
+  function newCandle(prev){
+    var o=prev?prev.c:mkt[1],drift=(Math.random()-.48)*vol()*.6;
+    var c=o+drift+(Math.sin(candles.length/9)*vol()*.15);
+    var h=Math.max(o,c)+Math.random()*vol()*.5,l=Math.min(o,c)-Math.random()*vol()*.5;
+    return{o:o,h:h,l:l,c:c};
+  }
+  function reset(){
+    mkt=MARKETS[$("scEdition").value][+$("scMarket").value||0];
+    candles=[];trade=null;sig="WAIT";lastRes="–";
+    for(var i=0;i<60;i++)candles.push(newCandle(candles[candles.length-1]));
+    update();
+  }
+  function ema(p){var k=2/(p+1),out=[],v=candles[0].c;candles.forEach(function(c,i){v=i?c.c*k+v*(1-k):c.c;out.push(v)});return out}
+  function rsi(p){
+    var g=0,l=0,n=candles.length;
+    for(var i=n-p;i<n;i++){var d=candles[i].c-candles[i-1].c;if(d>0)g+=d;else l-=d}
+    if(l===0)return 100;return 100-100/(1+g/l);
+  }
+  function fmt(x){return x.toLocaleString("en-IN",{maximumFractionDigits:2,minimumFractionDigits:x<1000?2:0})}
+  function update(){
+    var e9=ema(9),e21=ema(21),n=candles.length-1,c=candles[n],r=rsi(14);
+    var up=e9[n]>e21[n],crossUp=e9[n]>e21[n]&&e9[n-1]<=e21[n-1],crossDn=e9[n]<e21[n]&&e9[n-1]>=e21[n-1];
+    // check running trade
+    if(trade){
+      if(trade.dir===1){if(c.h>=trade.tp){lastRes="Target hit";trade=null}else if(c.l<=trade.sl){lastRes="Stop hit";trade=null}}
+      else{if(c.l<=trade.tp){lastRes="Target hit";trade=null}else if(c.h>=trade.sl){lastRes="Stop hit";trade=null}}
+    }
+    var recentUp=false,recentDn=false;
+    for(var k=0;k<3;k++){var j=n-k;if(e9[j]>e21[j]&&e9[j-1]<=e21[j-1])recentUp=true;if(e9[j]<e21[j]&&e9[j-1]>=e21[j-1])recentDn=true}
+    if(!trade){
+      var risk=vol()*1.6;
+      if(recentUp&&up&&r>50&&r<72){trade={dir:1,e:c.c,sl:c.c-risk,tp:c.c+risk*2};sig="BUY CALL";lastRes="Running"}
+      else if(recentDn&&!up&&r<50&&r>28){trade={dir:-1,e:c.c,sl:c.c+risk,tp:c.c-risk*2};sig="BUY PUT";lastRes="Running"}
+      else sig="WAIT";
+    }
+    var s=$("scSignal");s.textContent=sig;s.className=sig==="BUY CALL"?"buy":sig==="BUY PUT"?"sell":"";
+    $("scEntry").textContent=trade?fmt(trade.e):"–";
+    $("scSL").textContent=trade?fmt(trade.sl):"–";
+    $("scTP").textContent=trade?fmt(trade.tp):"–";
+    $("scRSI").textContent=r.toFixed(1);
+    $("scTrend").textContent=up?"Up":"Down";
+    $("scRes").textContent=lastRes;
+    draw(e9,e21);
+  }
+  function css(v){return getComputedStyle(document.documentElement).getPropertyValue(v).trim()}
+  function draw(e9,e21){
+    var dpr=window.devicePixelRatio||1,w=cv.clientWidth,h=cv.clientHeight;
+    cv.width=w*dpr;cv.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,w,h);
+    var view=candles.slice(-48),off=candles.length-view.length,hi=-1e12,lo=1e12;
+    view.forEach(function(c){hi=Math.max(hi,c.h);lo=Math.min(lo,c.l)});
+    if(trade){hi=Math.max(hi,trade.tp,trade.sl);lo=Math.min(lo,trade.tp,trade.sl)}
+    var pad=(hi-lo)*.08;hi+=pad;lo-=pad;
+    var Y=function(v){return h-8-(v-lo)/(hi-lo)*(h-16)},bw=(w-60)/view.length,up=css("--sc-up"),dn=css("--sc-down");
+    view.forEach(function(c,i){
+      var x=8+i*bw+bw/2,col=c.c>=c.o?up:dn;
+      ctx.strokeStyle=col;ctx.fillStyle=col;ctx.lineWidth=1;
+      ctx.beginPath();ctx.moveTo(x,Y(c.h));ctx.lineTo(x,Y(c.l));ctx.stroke();
+      var t=Y(Math.max(c.o,c.c)),b=Y(Math.min(c.o,c.c));ctx.fillRect(x-bw*.32,t,bw*.64,Math.max(1,b-t));
+    });
+    [[e9,"#4aa3ff"],[e21,"#f0b429"]].forEach(function(s){
+      ctx.strokeStyle=s[1];ctx.lineWidth=1.8;ctx.beginPath();
+      view.forEach(function(c,i){var x=8+i*bw+bw/2,y=Y(s[0][off+i]);i?ctx.lineTo(x,y):ctx.moveTo(x,y)});ctx.stroke();
+    });
+    if(trade){
+      [[trade.e,up],[trade.sl,dn],[trade.tp,up]].forEach(function(l,i){
+        ctx.strokeStyle=l[1];ctx.setLineDash(i===0?[]:[6,5]);ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(0,Y(l[0]));ctx.lineTo(w-52,Y(l[0]));ctx.stroke();
+        ctx.setLineDash([]);ctx.fillStyle=l[1];ctx.font="12px system-ui,sans-serif";ctx.fillText(["Entry","SL","Target"][i],w-48,Y(l[0])+4);
+      });
+    }
+  }
+  function step(){candles.push(newCandle(candles[candles.length-1]));update()}
+  function setTf(v){tf=v;$("tf1").setAttribute("aria-pressed",v===1);$("tf3").setAttribute("aria-pressed",v===3);reset()}
+
+  $("scEdition").addEventListener("change",function(){fill();reset()});
+  $("scMarket").addEventListener("change",reset);
+  $("tf1").addEventListener("click",function(){setTf(1)});
+  $("tf3").addEventListener("click",function(){setTf(3)});
+  $("scNext").addEventListener("click",step);
+  $("scNew").addEventListener("click",reset);
+  $("scAuto").addEventListener("click",function(){
+    var on=this.getAttribute("aria-pressed")!=="true";this.setAttribute("aria-pressed",on);
+    clearInterval(timer);if(on)timer=setInterval(step,900);
+  });
+  window.addEventListener("resize",function(){update()});
+  var tb=$("themeBtn");if(tb)tb.addEventListener("click",function(){setTimeout(update,30)});
+  fill();reset();
 })();
-</script></body></html>
+</script>
+</body>
+</html>
