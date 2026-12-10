@@ -3,6 +3,7 @@
 // <!--POSTS:all--> numbered list in index.html. Existing posts.json is used only to enrich metadata.
 import fs from 'node:fs'; import path from 'node:path'; import { execSync } from 'node:child_process';
 const SITE = 'https://bitomancy.in', R = process.cwd(), P = path.join(R, 'posts');
+const clean = u => u.replace(/\.html$/, ''); // published URLs are extensionless
 const read = f => fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : '';
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const m1 = (h, re) => (h.match(re) || [])[1]?.trim();
@@ -21,13 +22,14 @@ posts.sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.tit
 const fmt = d => new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 // 1. homepage serial list
 const idx = path.join(R, 'index.html'); let home = read(idx);
-const list = posts.map(p => `<li><a href="${p.url}"><span class="doc-cat">${esc(p.cat)}</span><span class="doc-title">${esc(p.title)}</span><small>${fmt(p.date)}</small></a></li>`).join('');
+const list = posts.map(p => `<li><a href="${clean(p.url)}"><span class="doc-cat">${esc(p.cat)}</span><span class="doc-title">${esc(p.title)}</span><small>${fmt(p.date)}</small></a></li>`).join('');
 home = home.replace(/<!--POSTS:all-->[\s\S]*?<!--\/POSTS:all-->/, `<!--POSTS:all-->${list}<!--/POSTS:all-->`); fs.writeFileSync(idx, home);
 // 2. sitemap
-const pages = [['', 1.0], ['blog.html', .9], ['bitomancy-scalper.html', .9], ['tools.html', .9], ['products.html', .7], ['shop.html', .7], ['about.html', .5], ['contact.html', .4], ['privacy.html', .2], ['terms.html', .2], ['disclaimer.html', .2], ['affiliate-disclosure.html', .2]]
+// Files are listed with .html (for lastmod lookup) but published URLs are extensionless: Cloudflare redirects *.html to the clean URL.
+const pages = [['', 1.0], ['blog.html', .9], ['bitomancy-scalper.html', .9], ['tools.html', .9], ['products.html', .7], ['about.html', .5], ['contact.html', .4], ['privacy.html', .2], ['terms.html', .2], ['disclaimer.html', .2], ['affiliate-disclosure.html', .2]]
   .filter(([f]) => !f || fs.existsSync(path.join(R, f)));
 const today = new Date().toISOString().slice(0, 10);
-const u = (loc, lm, cf, pr) => `<url><loc>${SITE}/${loc}</loc><lastmod>${lm}</lastmod><changefreq>${cf}</changefreq><priority>${pr.toFixed(1)}</priority></url>`;
+const u = (loc, lm, cf, pr) => `<url><loc>${SITE}/${clean(loc)}</loc><lastmod>${lm}</lastmod><changefreq>${cf}</changefreq><priority>${pr.toFixed(1)}</priority></url>`;
 const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
   pages.map(([f, pr]) => u(f, f ? iso(f) : (posts[0]?.date || today), f === '' || f === 'blog.html' ? 'daily' : 'monthly', pr)).join('\n') + '\n' +
   posts.map(p => u(p.url.slice(1), p.mod, 'monthly', .8)).join('\n') + '\n</urlset>\n';

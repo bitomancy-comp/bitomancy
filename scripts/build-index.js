@@ -24,7 +24,9 @@ const POSTS_JSON = path.join(ROOT, "posts.json");
 const SITEMAP_XML = path.join(ROOT, "sitemap.xml");
 const RSS_XML = path.join(ROOT, "rss.xml");
 
-const STATIC_PAGES = ["/", "/blog.html", "/tools.html", "/shop.html", "/about.html", "/contact.html", "/privacy.html", "/terms.html", "/disclaimer.html", "/affiliate-disclosure.html"];
+// Cloudflare serves pages without .html and redirects the .html URL, so every public URL here is extensionless.
+const clean = (u) => u.replace(/\.html$/, "");
+const STATIC_PAGES = ["/", "/blog", "/tools", "/products", "/bitomancy-scalper", "/about", "/contact", "/privacy", "/terms", "/disclaimer", "/affiliate-disclosure"];
 const DEFAULT_IMAGE = "/assets/og.svg";
 
 function escapeHTML(str = "") {
@@ -150,7 +152,7 @@ function readPost(filePath, fileName) {
 function rebuildSitemap(posts) {
   const urls = [
     ...STATIC_PAGES.map((p) => `<url><loc>${SITE_URL}${p}</loc></url>`),
-    ...posts.map((p) => `<url><loc>${SITE_URL}${p.url}</loc></url>`),
+    ...posts.map((p) => `<url><loc>${SITE_URL}${clean(p.url)}</loc></url>`),
   ];
   const xml = `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.join(
     ""
@@ -163,9 +165,9 @@ function rebuildRSS(posts) {
     .slice(0, 20)
     .map(
       (p) =>
-        `<item><title>${escapeHTML(p.title)}</title><link>${SITE_URL}${p.url}</link><description>${escapeHTML(
+        `<item><title>${escapeHTML(p.title)}</title><link>${SITE_URL}${clean(p.url)}</link><description>${escapeHTML(
           p.description
-        )}</description><pubDate>${rfc822(p.date)}</pubDate><guid>${SITE_URL}${p.url}</guid></item>`
+        )}</description><pubDate>${rfc822(p.date)}</pubDate><guid>${SITE_URL}${clean(p.url)}</guid></item>`
     )
     .join("");
   const xml = `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>${SITE_NAME}</title><link>${SITE_URL}/</link><description>AI, Tech &amp; Digital Growth</description>${items}</channel></rss>`;
@@ -178,9 +180,9 @@ const fmtDate = (iso) => new Date(iso + "T00:00:00Z").toLocaleDateString("en-US"
 const cat = (p) => escapeHTML((p.category || "").toUpperCase());
 const meta = (p) => escapeHTML(fmtDate(p.date) + (p.readTime ? " · " + p.readTime : ""));
 const fb = "this.remove()";
-const heroCard = (p) => `<div class="hero-media"><a href="${p.url}"><img src="${p.image}" alt="${escapeHTML(p.imageAlt)}" loading="eager" onerror="${fb}"></a><span class="image-label">${cat(p)}</span></div><div class="hero-copy"><span class="eyebrow">${cat(p)} · ${escapeHTML(fmtDate(p.date))}</span><h1><a href="${p.url}">${escapeHTML(p.title)}</a></h1><p>${escapeHTML(p.description)}</p><a class="button" href="${p.url}">Read article</a></div>`;
-const miniCard = (p) => `<a class="mini-card" href="${p.url}"><div class="mini-img"><img src="${p.image}" alt="${escapeHTML(p.imageAlt)}" loading="lazy" onerror="${fb}"></div><span>${cat(p)}</span><h3>${escapeHTML(p.title)}</h3><span class="mini-date">${meta(p)}</span></a>`;
-const articleCard = (p) => `<article class="article-card"><a class="card-image-link" href="${p.url}"><div class="card-img"><img src="${p.image}" alt="${escapeHTML(p.imageAlt)}" loading="lazy" onerror="${fb}"></div></a><div class="card-body"><span>${cat(p)}</span><h3><a href="${p.url}">${escapeHTML(p.title)}</a></h3><p>${escapeHTML(p.description)}</p><small>${meta(p)}</small></div></article>`;
+const heroCard = (p) => `<div class="hero-media"><a href="${clean(p.url)}"><img src="${p.image}" alt="${escapeHTML(p.imageAlt)}" loading="eager" onerror="${fb}"></a><span class="image-label">${cat(p)}</span></div><div class="hero-copy"><span class="eyebrow">${cat(p)} · ${escapeHTML(fmtDate(p.date))}</span><h1><a href="${clean(p.url)}">${escapeHTML(p.title)}</a></h1><p>${escapeHTML(p.description)}</p><a class="button" href="${clean(p.url)}">Read article</a></div>`;
+const miniCard = (p) => `<a class="mini-card" href="${clean(p.url)}"><div class="mini-img"><img src="${p.image}" alt="${escapeHTML(p.imageAlt)}" loading="lazy" onerror="${fb}"></div><span>${cat(p)}</span><h3>${escapeHTML(p.title)}</h3><span class="mini-date">${meta(p)}</span></a>`;
+const articleCard = (p) => `<article class="article-card"><a class="card-image-link" href="${clean(p.url)}"><div class="card-img"><img src="${p.image}" alt="${escapeHTML(p.imageAlt)}" loading="lazy" onerror="${fb}"></div></a><div class="card-body"><span>${cat(p)}</span><h3><a href="${clean(p.url)}">${escapeHTML(p.title)}</a></h3><p>${escapeHTML(p.description)}</p><small>${meta(p)}</small></div></article>`;
 
 function fillSlot(file, slot, html) {
   const fp = path.join(ROOT, file);
