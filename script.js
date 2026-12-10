@@ -50,7 +50,7 @@ if(searchInput && searchResults){
     const q=e.target.value.toLowerCase().trim();
     searchResults.innerHTML = q
       ? (allPosts.filter(p=>(p.category||"").toLowerCase().includes(q)||(p.title||"").toLowerCase().includes(q))
-          .map(p=>`<div class="result"><b>${(p.category||"").toUpperCase()}</b><br><a href="${p.url}">${p.title}</a></div>`)
+          .map(p=>`<div class="result"><b>${(p.category||"").toUpperCase()}</b><br><a href="${p.url.replace(/\.html$/,'')}">${p.title}</a></div>`)
           .join("") || "<p>No matching articles found.</p>")
       : "";
   });
