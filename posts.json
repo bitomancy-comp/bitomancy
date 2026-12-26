@@ -1,5 +1,15 @@
 [
   {
+    "title": "Auto Video Creation: How to Turn a Script Into a Video",
+    "description": "Auto video creation turns a script into voice, visuals, captions and a finished file. See how it works, which method to pick and what to check first.",
+    "url": "/posts/auto-video-creation-script-to-video.html",
+    "image": "/images/auto-video-creation.jpg",
+    "imageAlt": "Auto video creation pipeline: script, voice, visuals, captions and finished video",
+    "category": "HOW-TO",
+    "date": "2026-12-26",
+    "readTime": "7 min read"
+  },
+  {
     "title": "Nothing Ear (note) and Essential AI: Features, Price, Verdict",
     "description": "Nothing Ear (note) turns earbuds into an AI note-taker with a recording case and the Essential app. Features, price, privacy and who should buy it.",
     "url": "/posts/nothing-ear-note-essential-ai-platform.html",
